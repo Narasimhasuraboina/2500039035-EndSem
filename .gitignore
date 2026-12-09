@@ -1,0 +1,18 @@
+# Dependencies
+**/node_modules
+**/dist
+
+# Environment variables and secrets
+backend/.env
+**/.env.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.swp
