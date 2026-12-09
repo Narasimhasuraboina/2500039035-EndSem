@@ -1,1 +1,25 @@
-*{box-sizing:border-box}html{min-width:320px}body{margin:0}button,input,select,textarea{font:inherit}button{cursor:pointer}
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #edf2ff;
+  background: #080d19;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; }
+body {
+  margin: 0; min-width: 320px; min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 12% 4%, rgba(70, 105, 255, .20), transparent 34rem),
+    radial-gradient(ellipse at 92% 28%, rgba(25, 207, 190, .12), transparent 30rem),
+    linear-gradient(145deg, #080d19 0%, #0b1324 48%, #0a1220 100%);
+  background-attachment: fixed;
+}
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid #83a5ff; outline-offset: 3px;
+}
+::selection { background: rgba(113, 147, 255, .35); color: #fff; }

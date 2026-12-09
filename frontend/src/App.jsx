@@ -59,10 +59,9 @@ export default function App() {
     {notice && <div className="alert success">{notice}</div>}
     <StatsCards stats={stats} />
     <section className="layout">
-      {/* Form and table are separate components to keep this page focused on data handling. */}
       <GrievanceForm form={form} setForm={setForm} onSubmit={submit} />
       <GrievanceList items={items} visible={visible} stats={stats} filter={filter} setFilter={setFilter} search={search} setSearch={setSearch} loading={loading} onRefresh={loadData} onStatusChange={changeStatus} onDelete={remove} />
     </section>
-    <footer>Student Grievance Management System</footer>
+    <footer>STUDENT SERVICES · GRIEVANCE MANAGEMENT PORTAL</footer>
   </main>;
 }
